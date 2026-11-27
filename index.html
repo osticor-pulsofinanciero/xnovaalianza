@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SCORPIUS Fractal Wall — Alianza XNova Revolution</title>
+  <meta name="description" content="SCORPIUS Fractal Wall: la alianza que construye un muro fractal entre las estrellas. Únete al enjambre.">
+  <link rel="icon" type="image/png" href="scorpius.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Fondo estelar animado -->
+  <canvas id="stars"></canvas>
+
+  <!-- Barra de navegación -->
+  <header class="nav">
+    <a href="#hero" class="brand">
+      <img src="scorpius.png" alt="Escudo SCORPIUS" class="brand-logo">
+      <span>SCORPIUS<em>Fractal Wall</em></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">Nosotros</a>
+      <a href="#stats">Fuerza</a>
+      <a href="#members">Miembros</a>
+      <a href="#news">Comunicados</a>
+      <a href="#rules">Código</a>
+      <a href="#join" class="btn-nav">Únete</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <div class="hero-glow"></div>
+      <div class="shield-wrap">
+        <img src="scorpius.png" alt="Escudo de la alianza SCORPIUS Fractal Wall" class="hero-shield">
+      </div>
+      <h1>
+        <span class="h1-main">SCORPIUS</span>
+        <span class="h1-sub">Fractal Wall</span>
+      </h1>
+      <p class="tagline">El aguijón que protege el infinito. Un muro fractal entre las estrellas.</p>
+      <div class="hero-actions">
+        <a href="#join" class="btn primary">Reclutar mi flota</a>
+        <a href="#about" class="btn ghost">Conocer la alianza</a>
+      </div>
+      <div class="scroll-hint">▼</div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section id="about" class="section reveal">
+      <h2 class="section-title">¿Quiénes somos?</h2>
+      <p class="lead">
+        SCORPIUS Fractal Wall no es solo una alianza: es una estructura viva. Cada comandante es una
+        pieza del fractal, y juntos formamos un muro que ninguna flota enemiga puede atravesar.
+      </p>
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon">🛡️</div>
+          <h3>Defensa fractal</h3>
+          <p>Defensa en capas: cada miembro protege a su vecino y el conjunto se vuelve impenetrable.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">📈</div>
+          <h3>Crecimiento compartido</h3>
+          <p>Rutas de recursos, tecnología compartida y apoyo logístico para que nadie se quede atrás.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🧬</div>
+          <h3>Comunidad real</h3>
+          <p>Actividad constante, chat amistoso y operaciones coordinadas. Aquí se viene a jugar y a ganar.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ESTADÍSTICAS -->
+    <section id="stats" class="section">
+      <h2 class="section-title">Fuerza de la alianza</h2>
+      <div class="stats-grid">
+        <div class="stat">
+          <span class="stat-num" data-target="1240000">0</span>
+          <span class="stat-label">Puntos de alianza</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-target="12">0</span>
+          <span class="stat-label">Comandantes</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-target="34">0</span>
+          <span class="stat-label">Colonias activas</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-target="213">0</span>
+          <span class="stat-label">Ataques repelidos</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- MIEMBROS -->
+    <section id="members" class="section reveal">
+      <h2 class="section-title">El enjambre</h2>
+      <p class="lead">Comandantes que sostienen el muro. Cada uno, una pieza del fractal.</p>
+      <div class="members-grid" id="membersGrid"></div>
+    </section>
+
+    <!-- COMUNICADOS -->
+    <section id="news" class="section reveal">
+      <h2 class="section-title">Comunicados</h2>
+      <div class="news-list" id="newsList"></div>
+    </section>
+
+    <!-- CÓDIGO -->
+    <section id="rules" class="section reveal">
+      <h2 class="section-title">Código Scorpius</h2>
+      <ol class="rules">
+        <li>La lealtad es nuestro primer escudo: jamás se ataca a un aliado.</li>
+        <li>Responde a las llamadas de apoyo: el muro se construye entre todos.</li>
+        <li>Comparte recursos y tecnología; el crecimiento individual fortalece al enjambre.</li>
+        <li>Respeta los pactos de no agresión: nuestra palabra vale más que una flota.</li>
+        <li>Mantente activo y avisa si vas a ausentarte.</li>
+        <li>Participa en las operaciones conjuntas y en el chat de la alianza.</li>
+      </ol>
+    </section>
+
+    <!-- ÚNETE -->
+    <section id="join" class="section join reveal">
+      <div class="join-box">
+        <h2>Únete a la Fractal Wall</h2>
+        <p>
+          Buscamos comandantes activos, con hambre de crecer y ganas de defender a los suyos.
+          Si tu flota busca un hogar, el aguijón de Scorpius te espera.
+        </p>
+        <a href="#" class="btn primary" id="joinBtn">Contactar en el juego</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <strong>SCORPIUS FRACTAL WALL</strong>
+    <p>Alianza de XNova Revolution · <span id="year"></span> · El aguijón que protege el infinito.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
